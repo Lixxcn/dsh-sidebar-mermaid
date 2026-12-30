@@ -8,7 +8,7 @@ import {
 import mermaid from 'mermaid'
 
 const NS = 'documentMermaid'
-const MARKDOWN_ID = 'dsh-mermaid/markdown'
+const MARKDOWN_ID = 'dsh-sidebar-mermaid/markdown'
 const FRONTMATTER = /^\uFEFF?---[ \t]*\r?\n(?:([\s\S]*?)\r?\n)??(?:---|\.\.\.)[ \t]*(?:\r?\n|$)/u
 
 let diagramSequence = 0
