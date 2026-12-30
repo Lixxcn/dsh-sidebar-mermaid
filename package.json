@@ -1,7 +1,6 @@
 {
   "name": "dsh-sidebar-mermaid",
   "version": "0.1.0",
-  "private": true,
   "description": "Render Mermaid diagrams in the DSH sidebar Markdown preview",
   "type": "module",
   "exports": {
@@ -29,5 +28,9 @@
         "@deepseek-ai/dsh-client-ui-sidebar-documentpreview"
       ]
     }
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "mermaid": "^13.0.0"
   }
 }
