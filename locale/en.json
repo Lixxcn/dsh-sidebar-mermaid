@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar Mermaid preview",
+    "description": "Renders Mermaid diagrams (flowcharts, sequence diagrams, and other Mermaid types) in Markdown files opened from the right sidebar's Files tab. Markdown files use this renderer automatically; other code fences and the rest of the document keep the standard preview."
+  }
+}

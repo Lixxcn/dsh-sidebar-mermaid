@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "侧边栏 Mermaid 预览",
+    "description": "在右侧边栏打开的文件里，自动把 Markdown 文档中的 mermaid 代码块渲染成流程图、时序图等图表；其余代码块和文档其它内容保持标准预览。"
+  }
+}
